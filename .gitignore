@@ -1,3 +1,20 @@
+node_modules
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+build
+dist
+.vscode
+.idea
+.DS_Store
+.env.development
+.env.production
+.env.test
+.env.production.local
+.env.test.local
+.env.development.local
 # Logs
 logs
 *.log

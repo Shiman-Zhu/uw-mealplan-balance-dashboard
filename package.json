@@ -1,0 +1,20 @@
+{
+  "name": "watcard_scraper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npm run kill-server && concurrently \"npm run dev:server\" \"npm run dev:dashboard\"",
+    "dev:server": "cd mealplan-server && node server.js",
+    "kill-server": "lsof -ti:4000 | xargs kill -9 2>/dev/null || echo 'No process found on port 4000'",
+    "dev:dashboard": "wait-on http://localhost:4000/ -t 10000 && cd mealplan-dashboard && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "wait-on": "^9.0.1"
+  }
+}
